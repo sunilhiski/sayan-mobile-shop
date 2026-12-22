@@ -225,7 +225,7 @@ Features, compatibility and security should be tested in your own deployment env
 
 👨‍💻 Developer
 
-Sayan Mobile Shop
+ Sunil Hiski Magar
 
 GitHub: https://github.com/Sunilhiski
 
